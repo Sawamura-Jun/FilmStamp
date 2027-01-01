@@ -1,0 +1,20 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <ApplicationIcon>Assets\FilmStamp.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\FilmStamp.ico" />
+    <PackageReference Include="BitMiracle.LibJpeg.NET" Version="1.5.324" GeneratePathProperty="true" />
+    <None Include="$(PkgBitMiracle_LibJpeg_NET)\license.txt" Link="Licenses\LibJpeg.NET.txt" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\FilmStamp.ini" Link="FilmStamp.ini" CopyToOutputDirectory="PreserveNewest" />
+    <InternalsVisibleTo Include="FilmStamp.Tests" />
+  </ItemGroup>
+
+</Project>

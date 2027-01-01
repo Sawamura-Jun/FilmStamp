@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="FilmStamp.csproj" />
+  <Project Path="../FilmStamp.Tests/FilmStamp.Tests.csproj" />
+</Solution>
