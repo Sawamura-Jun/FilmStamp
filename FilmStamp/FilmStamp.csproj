@@ -12,7 +12,10 @@
   <ItemGroup>
     <Resource Include="Assets\FilmStamp.ico" />
     <PackageReference Include="BitMiracle.LibJpeg.NET" Version="1.5.324" GeneratePathProperty="true" />
-    <None Include="$(PkgBitMiracle_LibJpeg_NET)\license.txt" Link="Licenses\LibJpeg.NET.txt" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="$(PkgBitMiracle_LibJpeg_NET)\license.txt" Link="Licenses\LibJpeg.NET.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <!-- 公開時に配布用の説明書とライセンスを同梱する。 -->
+    <None Update="Distribution\README.txt;Distribution\THIRD-PARTY-NOTICES.txt" TargetPath="%(Filename)%(Extension)" CopyToPublishDirectory="PreserveNewest" />
+    <None Update="Distribution\DotNetRuntime.txt" TargetPath="Licenses\DotNetRuntime.txt" CopyToPublishDirectory="PreserveNewest" />
     <None Include="..\FilmStamp.ini" Link="FilmStamp.ini" CopyToOutputDirectory="PreserveNewest" />
     <InternalsVisibleTo Include="FilmStamp.Tests" />
   </ItemGroup>

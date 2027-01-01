@@ -1,0 +1,31 @@
+FilmStamp — Third-party notices
+
+BitMiracle.LibJpeg.NET 1.5.324
+----------------------------
+FilmStamp uses this library to read and write JPEG images.
+Copyright (c) 2008-2020, Bit Miracle. All rights reserved.
+The complete redistribution conditions and disclaimer are included in
+Licenses\LibJpeg.NET.txt.
+https://www.nuget.org/packages/BitMiracle.LibJpeg.NET/1.5.324
+
+This software is based in part on the work of the Independent JPEG Group.
+Copyright (C) 1991-1998, Thomas G. Lane.
+https://www.ijg.org/
+
+.NET application host
+---------------------
+FilmStamp.exe uses the .NET application host (apphost).
+Copyright (c) .NET Foundation and Contributors.
+The .NET runtime source license is included in Licenses\DotNetRuntime.txt.
+https://github.com/dotnet/runtime/tree/release/10.0/src/native/corehost
+
+External requirements and trademarks
+------------------------------------
+The .NET Desktop Runtime and the Georgia font are supplied separately.
+FilmStamp uses the font installed on Windows.
+FilmStamp is an independent application. It is not affiliated with or
+endorsed by FUJIFILM Corporation. Product names and trademarks belong
+to their respective owners.
+
+These notices apply to the components identified above. They do not
+grant a license to FilmStamp itself.

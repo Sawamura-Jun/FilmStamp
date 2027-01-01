@@ -2,7 +2,11 @@ namespace FilmStamp.Tests;
 
 public class SettingsTests
 {
-    // タイトルバーに表示する文字列が StampSettings に集約されていることを確認する。
+    // タイトルに表示するバージョンを配布するアセンブリと照合する。
     [Fact]
-    public void WindowTitleIsFilmStamp() => Assert.Equal("FilmStamp", StampSettings.WindowTitle);
+    public void WindowTitleIncludesFilmStampVersion()
+    {
+        var version = typeof(StampSettings).Assembly.GetName().Version!;
+        Assert.Equal(StampSettings.WindowTitle, $"FilmStamp v{version.ToString(3)}");
+    }
 }
