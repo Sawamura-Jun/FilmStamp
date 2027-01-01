@@ -1,7 +1,10 @@
 FilmStamp | Windows 11 x64
+GitHub  https://github.com/Sawamura-Jun/FilmStamp
 
 English
 -------
+FilmStamp is released under the MIT License. The full license appears below.
+
 Extract the entire folder before opening FilmStamp.exe. Keep the DLLs,
 configuration files, notices and Licenses folder together.
 Install the .NET Desktop Runtime 10 (Windows x64) if prompted.
@@ -22,6 +25,8 @@ restart the app. See THIRD-PARTY-NOTICES.txt for acknowledgements.
 
 日本語
 ------
+FilmStamp は MIT ライセンスで公開しています。ライセンス全文は末尾をご覧ください。
+
 フォルダー全体を展開し、FilmStamp.exe を起動してください。DLL、設定ファイル、
 第三者表記、Licenses フォルダーは同じ構成のままお使いください。
 起動時に案内が出たら、上記リンクから .NET デスクトップ ランタイム 10
@@ -38,3 +43,25 @@ restart the app. See THIRD-PARTY-NOTICES.txt for acknowledgements.
 名称は Exif の UserComment と XPComment に記録されます。いずれかに候補の名称が
 含まれている場合は上書きしません。候補は FilmStamp.ini に UTF-8 で1行ずつ記載し、
 アプリを再起動すると反映されます。第三者表記は THIRD-PARTY-NOTICES.txt をご覧ください。
+
+MIT License
+
+Copyright (c) 2027 Sawamura-Jun
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

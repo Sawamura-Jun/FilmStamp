@@ -9,6 +9,12 @@
     <ApplicationIcon>Assets\FilmStamp.ico</ApplicationIcon>
   </PropertyGroup>
 
+  <!-- 公開用 DLL に開発環境の PDB の絶対パスを記録しない。 -->
+  <PropertyGroup Condition="'$(Configuration)' == 'Release'">
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+  </PropertyGroup>
+
   <ItemGroup>
     <Resource Include="Assets\FilmStamp.ico" />
     <PackageReference Include="BitMiracle.LibJpeg.NET" Version="1.5.324" GeneratePathProperty="true" />

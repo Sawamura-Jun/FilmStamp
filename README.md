@@ -1,5 +1,9 @@
 # FilmStamp
 
+![FilmStamp preview showing a Velvia stamp in the upper-left corner of a Falcon 9 photo](docs/filmstamp.jpg)
+
+*Photo / 写真 — [SpaceX](https://www.flickr.com/photos/spacexphotos/16511594820/)*
+
 ## English
 
 A WPF app for Windows 11. Choose one of the four corners of a JPEG and stamp the film simulation name into it.
